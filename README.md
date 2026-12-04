@@ -15,7 +15,6 @@
 - [Clojure](#clojure)
 - [D](#d)
 - [Dart](#dart)
-- [Dockerfile](#dockerfile)
 - [Fluent](#fluent)
 - [Game Maker Language](#game-maker-language)
 - [Go](#go)
@@ -191,10 +190,6 @@
 - [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 
-## Dockerfile 
-
-- [MicrosoftDocs/windows-powershell-docs](https://github.com/MicrosoftDocs/windows-powershell-docs) - This repo is used to contribute to Windows, Windows Server, and MDOP PowerShell module documentation.
-
 ## Fluent 
 
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
@@ -314,7 +309,6 @@
 - [react/react](https://github.com/react/react) - The library for web and native user interfaces.
 - [adam-p/markdown-here](https://github.com/adam-p/markdown-here) - Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.
 - [bundyfx/resizer](https://github.com/bundyfx/resizer) - A modern NodeJS/Lambda Image resizer
-- [MicrosoftDocs/office-docs-powershell](https://github.com/MicrosoftDocs/office-docs-powershell) - PowerShell Reference for Office Products - Short URL: aka.ms/office-powershell
 - [ToxicRevolution/CSGORankMeWeb](https://github.com/ToxicRevolution/CSGORankMeWeb) - Web interface for Rank Me CSGO Stat tracking plugin
 - [alexcroox/Arsenal.js](https://github.com/alexcroox/Arsenal.js) - Arma 3 Virtual Arsenal in Javascript
 
