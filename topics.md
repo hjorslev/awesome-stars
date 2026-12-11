@@ -1526,6 +1526,7 @@
 
 ## others 
 
+- [pelarsen/UefiAssociationManager](https://github.com/pelarsen/UefiAssociationManager) - Signed ARM64 and x64 downloads for Device association Manager (UEFI), published by Endvanta.
 - [haavarstein/intune-dashboard](https://github.com/haavarstein/intune-dashboard) - A clean, client-side dashboard for visualizing Microsoft Intune data exports.
 - [ecubrooks/DDM-Update-Companion](https://github.com/ecubrooks/DDM-Update-Companion) - A lightweight macOS SwiftUl utility that monitors DDM software update enforcement deadlines and delivers compact, non-intrusive update reminders.
 - [dknn/skills-PSValidate](https://github.com/dknn/skills-PSValidate) - 
