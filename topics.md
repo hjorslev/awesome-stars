@@ -780,6 +780,7 @@
 - [foundry-osd/foundry](https://github.com/foundry-osd/foundry) - Open-source Windows 11 deployment solution for enterprise IT. Build bootable USB or ISO media, then deploy Windows with the right drivers, firmware, and configuration. Supports Autopilot and Active Di
 - [EvotecIT/OfficeIMO](https://github.com/EvotecIT/OfficeIMO) - MIT-licensed, COM-free .NET libraries for creating, reading, editing, converting, rendering, and extracting Office, PDF, email, OneNote, and text formats.
 - [damienbod/MicrosoftEntraIDMudBlazor](https://github.com/damienbod/MicrosoftEntraIDMudBlazor) - Securing a MudBlazor UI web application using security headers and Microsoft Entra ID
+- [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) - Blazor Component Library based on Material Design principles. Do more with Blazor, utilizing CSS and keeping JavaScript to a bare minimum.
 - [insomnimus/ps-dotenv](https://github.com/insomnimus/ps-dotenv) - A feature complete and unintrusive direnv for Powershell Core
 - [files-community/Files](https://github.com/files-community/Files) - A modern file manager that helps users organize their files and folders.
 - [giansalex/Php-Nuget-Server](https://github.com/giansalex/Php-Nuget-Server) - PHP Nuget Server
@@ -1351,6 +1352,7 @@
 
 ## material-design 
 
+- [MudBlazor/MudBlazor](https://github.com/MudBlazor/MudBlazor) - Blazor Component Library based on Material Design principles. Do more with Blazor, utilizing CSS and keeping JavaScript to a bare minimum.
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
 - [google/material-design-icons](https://github.com/google/material-design-icons) - Material Design icons by Google (Material Symbols)
 - [mui/material-ui](https://github.com/mui/material-ui) - Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.
@@ -1526,6 +1528,7 @@
 
 ## others 
 
+- [ugurkocde/IntuneDeviceQuery](https://github.com/ugurkocde/IntuneDeviceQuery) - This repository contains a wide array of KQL Queries ready for you to easily copy, paste, and execute within Intune.
 - [pelarsen/UefiAssociationManager](https://github.com/pelarsen/UefiAssociationManager) - Signed ARM64 and x64 downloads for Device association Manager (UEFI), published by Endvanta.
 - [haavarstein/intune-dashboard](https://github.com/haavarstein/intune-dashboard) - A clean, client-side dashboard for visualizing Microsoft Intune data exports.
 - [ecubrooks/DDM-Update-Companion](https://github.com/ecubrooks/DDM-Update-Companion) - A lightweight macOS SwiftUl utility that monitors DDM software update enforcement deadlines and delivers compact, non-intrusive update reminders.
