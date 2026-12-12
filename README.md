@@ -349,6 +349,7 @@
 
 ## Others 
 
+- [ugurkocde/IntuneDeviceQuery](https://github.com/ugurkocde/IntuneDeviceQuery) - This repository contains a wide array of KQL Queries ready for you to easily copy, paste, and execute within Intune.
 - [pelarsen/UefiAssociationManager](https://github.com/pelarsen/UefiAssociationManager) - Signed ARM64 and x64 downloads for Device association Manager (UEFI), published by Endvanta.
 - [ph0tacular/unifi-wazuh](https://github.com/ph0tacular/unifi-wazuh) - Decoders and rules for Wazuh
 - [sergeii/swat-patches](https://github.com/sergeii/swat-patches) - Collection of SWAT 4 server and client patches
