@@ -232,6 +232,7 @@
 ## HTML 
 
 - [haavarstein/intune-dashboard](https://github.com/haavarstein/intune-dashboard) - A clean, client-side dashboard for visualizing Microsoft Intune data exports.
+- [mthorngaard/InstallScout-releases](https://github.com/mthorngaard/InstallScout-releases) - Find silent install switches for a Windows EXE or MSI without running the installer. Try the command in Windows Sandbox, then build a PSADT .intunewin and upload the Win32 app to Intune.
 - [xz/new.css](https://github.com/xz/new.css) - A classless CSS framework to write modern websites using only HTML.
 - [shiva-gandla/wp-torrent-parser](https://github.com/shiva-gandla/wp-torrent-parser) - 
 - [ugurkocde/IntuneRBAC](https://github.com/ugurkocde/IntuneRBAC) - 
@@ -874,7 +875,6 @@
 
 ## Python 
 
-- [mthorngaard/InstallScout-releases](https://github.com/mthorngaard/InstallScout-releases) - Find silent install switches for a Windows EXE or MSI without running the installer. Try the command in Windows Sandbox, then build a PSADT .intunewin and upload the Win32 app to Intune.
 - [oabdullah3/omi-posh](https://github.com/oabdullah3/omi-posh) - Oh My Posh themes for your terminal, designed by me
 - [almenscorner/IntuneCD](https://github.com/almenscorner/IntuneCD) - Tool to backup, update and document configurations in Intune
 - [Deepshah0308/awesome-intunetools](https://github.com/Deepshah0308/awesome-intunetools) - A curated, searchable directory of 122 community tools, scripts and utilities for Microsoft Intune administrators.
